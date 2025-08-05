@@ -1,0 +1,9 @@
+LICENSE
+README.md
+setup.py
+src/marc/generated/__init__.py
+src/marc/generated/test.py
+src/marc/marc.egg-info/PKG-INFO
+src/marc/marc.egg-info/SOURCES.txt
+src/marc/marc.egg-info/dependency_links.txt
+src/marc/marc.egg-info/top_level.txt
